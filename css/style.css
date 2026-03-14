@@ -1,0 +1,751 @@
+/* IMPORT FONT */
+
+@import url('https://fonts.googleapis.com/css2?family=Montaga&family=Montserrat:wght@400&display=swap');
+
+
+/* RESET BASE */
+
+body{
+margin:0;
+font-family:'Montserrat', sans-serif;
+}
+
+
+/* HEADER */
+
+header{
+background-color:#2F5D73;
+padding:15px 40px;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+
+/* CONTAINER */
+
+header .container{
+display:flex;
+justify-content:space-between;
+align-items:center;
+max-width: 1100px;
+margin: auto;
+}
+
+
+/* TITOLO SITO */
+
+header h1{
+color:#EDC664;
+font-family:'Montaga', serif;
+font-size:22px;
+margin:0;
+}
+
+
+/* MENU */
+
+nav ul{
+list-style:none;
+display:flex;
+gap:30px;
+margin:0;
+padding:0;
+}
+
+
+/* LINK MENU */
+
+nav a{
+text-decoration:none;
+color:white;
+font-family:'Montserrat', sans-serif;
+font-weight:400;
+}
+nav a{
+text-decoration:none;
+color:white;
+font-family:'Montserrat', sans-serif;
+font-weight:400;
+position:relative;
+}
+
+/* linea animata */
+
+nav a::after{
+content:"";
+position:absolute;
+left:0;
+bottom:-5px;
+width:0;
+height:2px;
+background-color:#EDC664;
+transition:0.3s;
+}
+
+nav a:hover::after{
+width:100%;
+}
+/* HERO */
+
+.hero{
+height:400px;
+background-image:url("../img/hero2.jpg");
+background-size:cover;
+background-position:center;
+
+display:flex;
+justify-content:center;
+align-items:center;
+position: relative;
+margin-bottom: 20px;
+}
+
+.overlay{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+
+background-color:#2F5D73;
+opacity:0.36;
+
+}
+.hero h2{
+color:white;
+font-family:'Montaga', serif;
+font-size:40px;
+text-align:center;
+position: relative;
+z-index: 2;
+}
+
+.intro{
+margin-top: 10px;
+margin-bottom:10px ;
+font-family:'Montserrat', sans-serif;
+color:#4a5a63;
+line-height:1.6;
+display: block;
+}
+.titolo-sezione{
+font-family:'Montaga', serif;
+color:#EDC664;
+font-size:32px;
+margin-top: 15px;
+margin-bottom:40px;
+display: block;
+}
+.cards-container{
+max-width:1100px;
+margin:auto 80px auto;
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:30px;
+}
+
+.card{
+text-decoration:none;
+color:inherit;
+
+border-radius:20px;
+overflow:hidden;
+
+background:white;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+
+transition:all 0.3s ease;
+position:relative;
+}
+
+.card img{
+width:100%;
+height:250px;
+object-fit:cover;
+display:block;
+transition:transform 0.4s ease;
+}
+
+.card-info{
+padding:18px;
+}
+.card-info h3{
+font-family:'Montserrat', sans-serif;
+font-size:18px;
+margin:0;
+color:#2F5D73;
+}
+.luogo{
+margin-top:6px;
+font-size:14px;
+color:#7c8b94;
+display: flex;
+align-items: center;
+gap: 4px;
+}
+.card:hover{
+transform:translateY(-5px);
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+.container{
+max-width:1100px;
+margin:auto;
+padding: 20px;
+}
+.intro p{
+display:block;
+width:100%;
+}
+
+.titolo-sezione{
+display:block;
+width:100%;
+}
+.material-icons{
+font-size:18px;
+color:#EDC664;
+}
+
+.card:hover img{
+transform:scale(1.05);
+}
+.card::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:250px;
+background:rgba(0,0,0,0.2);
+opacity:0;
+transition:opacity 0.3s ease;
+}
+.card:hover::before{
+opacity:1;
+}
+
+.altre-titolo{
+font-family:'Montaga', serif;
+color:#EDC664;
+font-size:28px;
+margin-top:40px;
+margin-bottom:25px;
+}
+.altre-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+}
+.card-piccola{
+text-decoration:none;
+color:inherit;
+background:white;
+border-radius:16px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+transition:0.3s;
+}
+
+.card-piccola img{
+width:100%;
+height:120px;
+object-fit:cover;
+display:block;
+transition:transform 0.4s ease;
+}
+.card-piccola:hover img{
+transform:scale(1.05);
+}
+
+.piccola-info{
+padding:12px;
+}
+
+.piccola-info h4{
+font-family:'Montserrat', sans-serif;
+font-size:14px;
+margin:0;
+color:#2F5D73;
+}
+.card-piccola:hover{
+transform:translateY(-4px);
+box-shadow:0 10px 25px rgba(0,0,0,0.18);
+}
+
+/* FOOTER */
+
+footer{
+margin-top:80px;
+background:#2F5D73;
+color:white;
+}
+
+/* parte sopra */
+
+.footer-top{
+text-align:center;
+padding:30px 20px;
+border-bottom:1px solid rgba(255,255,255,0.2);
+}
+
+.footer-top h3{
+font-family:'Montserrat', sans-serif;
+letter-spacing:2px;
+font-size:14px;
+margin-bottom:15px;
+}
+
+.footer-links{
+display:flex;
+justify-content:center;
+gap:60px;
+}
+
+.footer-links a{
+color:white;
+text-decoration:none;
+font-size:14px;
+}
+
+/* parte sotto */
+
+.footer-bottom{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 0;
+}
+
+.footer-bottom h2{
+font-family:'Montaga', serif;
+color:#EDC664;
+font-size:20px;
+margin:0;
+}
+
+.social p{
+display:flex;
+align-items: center;
+gap:10px;
+font-size:12px;
+}
+
+.social a{
+color:white;
+text-decoration:none;
+}
+
+/* HERO SPECIFICA CATANIA */
+
+.hero-catania{
+background-image:url("../img/catania2.jpg");
+}
+
+
+/* INTRO TESTO */
+
+.intro-dettaglio{
+max-width:900px;
+font-weight:500;
+color:#2F5D73;
+line-height:1.7;
+margin:40px 0 50px 0;
+}
+
+
+/* SEZIONI DETTAGLIO */
+
+.sezione-dettaglio{
+margin:30px auto;
+}
+
+
+/* GRID IMMAGINE + TESTO */
+
+.grid-dettaglio{
+display:grid;
+grid-template-columns:420px 1fr;
+gap:30px;
+align-items:center;
+}
+
+
+/* VERSIONE INVERTITA */
+
+.grid-dettaglio.reverse{
+direction:rtl;
+}
+
+.grid-dettaglio.reverse .text-box{
+direction:ltr;
+}
+
+
+/* IMMAGINI */
+.img-box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    }
+.img-box img{
+width: 380px;
+height: 260px;
+border-radius:18px;
+object-fit:cover;
+}
+
+
+/* TESTO */
+
+.text-box{
+max-width:420px;
+}
+.text-box p{
+margin-top:8px;
+}
+
+.text-box h3{
+font-family:'Montaga', serif;
+color:#EDC664;
+font-size:22px;
+margin-bottom:10px;
+}
+
+.text-box p{
+font-size:15px;
+line-height:1.7;
+color:#4a5a63;
+}
+
+/* SCHEDA SINTETICA */
+
+.text-box strong{
+font-weight:600;
+color:#2F5D73;
+}
+
+.img-box img{
+transition:transform 0.4s ease;
+}
+
+.img-box img:hover{
+transform:scale(1.03);
+}
+.img-box img{
+transition:transform 0.4s ease;
+}
+
+.img-box img:hover{
+transform:scale(1.03);
+}
+
+@media (max-width:900px){
+
+.grid-dettaglio{
+grid-template-columns:1fr;
+gap:30px;
+}
+
+.grid-dettaglio.reverse{
+direction:ltr;
+}
+
+.text-box{
+max-width:100%;
+}
+
+.img-box img{
+max-width:100%;
+}
+
+}
+.img-box img{
+transition:transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.img-box img:hover{
+transform:scale(1.03);
+box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+.fade-up{
+opacity:0;
+transform:translateY(40px);
+animation:fadeUp 0.8s ease forwards;
+}
+
+@keyframes fadeUp{
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.img-box img{
+transition:transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.img-box img:hover{
+transform:scale(1.03);
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+.hero-siracusa{
+background-image:url("../img/siracusa.jpg");
+}
+
+.hero-ragusa{
+background-image:url("../img/ragusa.jpg");
+}
+
+.hero-palermo{
+background-image:url("../img/palermo.jpg");
+}
+
+/* --------------------- */
+/* PAGINA INFO */
+/* --------------------- */
+
+.info-container{
+max-width:900px;
+margin-top:40px;
+margin-bottom:60px;
+}
+
+
+/* TITOLO PAGINA */
+
+.info-title{
+font-family:'Montaga', serif;
+font-size:30px;
+color:#2F5D73;
+margin-bottom:25px;
+font-weight:bold;
+}
+
+
+/* TITOLI PARAGRAFI */
+
+.info-heading{
+font-family:'Montaga', serif;
+color:#EDC664;
+font-size:22px;
+margin-top:35px;
+margin-bottom:10px;
+}
+.info-heading::after{
+content:"";
+display:block;
+width:50px;
+height:2px;
+background:#EDC664;
+margin-top:6px;
+}
+
+
+/* TESTO PARAGRAFI */
+
+.info-container p{
+color:#2F5D73;
+line-height:1.7;
+margin-bottom:12px;
+font-size:16px;
+}
+
+
+/* LISTE */
+
+.info-container ul{
+margin-top:8px;
+margin-bottom:15px;
+padding-left:18px;
+color:#2F5D73;
+line-height:1.7;
+}
+
+
+/* --------------------- */
+/* STRUTTURA DEL SITO */
+/* --------------------- */
+
+.struttura-grid{
+display:grid;
+grid-template-columns:1fr 320px;
+gap:40px;
+align-items:stretch;
+
+}
+
+
+/* IMMAGINE SICILIA */
+
+.mappa-sicilia img{
+width:100%;
+height:100%;
+border-radius:12px;
+
+}
+
+
+/* --------------------- */
+/* RESPONSIVE */
+/* --------------------- */
+
+@media (max-width:900px){
+
+.struttura-grid{
+grid-template-columns:1fr;
+}
+
+.mappa-sicilia{
+margin-top:20px;
+}
+
+.mappa-sicilia img{
+width:150px;
+}
+
+}
+
+.footer-links a,
+.social a{
+transition:0.3s;
+}
+
+.footer-links a:hover,
+.social a:hover{
+color:#EDC664;
+}
+
+img{
+transition:transform 0.4s ease;
+}
+
+img:hover{
+transform:scale(1.02);
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+header{
+transition:box-shadow 0.3s ease;
+}
+
+header:hover{
+box-shadow:0 4px 15px rgba(0,0,0,0.15);
+}
+
+.titolo-sezione::after,
+.info-heading::after{
+content:"";
+display:block;
+width:60px;
+height:2px;
+background:#EDC664;
+margin-top:8px;
+}
+
+/* ---------------- MOBILE ---------------- */
+
+@media (max-width: 768px){
+
+/* HEADER */
+
+header .container{
+flex-direction:column;
+align-items:flex-start;
+gap:10px;
+}
+
+header h1{
+font-size:20px;
+line-height:1.2;
+}
+
+/* MENU */
+
+nav ul{
+gap:20px;
+flex-wrap:wrap;
+}
+
+/* HERO */
+
+.hero{
+height:300px;
+padding:20px;
+}
+
+.hero h2{
+font-size:28px;
+text-align:center;
+}
+
+/* TESTO INTRO */
+
+.intro{
+padding:0 20px;
+}
+
+/* CARD */
+
+.cards-container{
+grid-template-columns:1fr;
+padding:0 20px;
+}
+
+/* ALTRE PIAZZE */
+
+.altre-grid{
+grid-template-columns:1fr 1fr;
+padding:0 20px;
+}
+
+/* FOOTER */
+
+.footer-links{
+flex-direction:column;
+gap:10px;
+}
+
+.footer-bottom{
+flex-direction:column;
+gap:10px;
+text-align:center;
+}
+
+}
+
+/* RESPONSIVE UNIVERSALE */
+
+@media (max-width:768px){
+
+.container{
+flex-direction:column;
+}
+
+.cards-container{
+grid-template-columns:1fr;
+}
+
+.altre-grid{
+grid-template-columns:1fr;
+}
+
+.hero{
+height:280px;
+}
+
+.hero h2{
+font-size:26px;
+}
+
+.card img{
+height:220px;
+}
+
+}
